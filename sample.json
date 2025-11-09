@@ -1,0 +1,21 @@
+{
+    "name":"Anant",
+    "Age":21,
+    "Gender":"Male",
+    "is_active":true,
+    "client":{
+        "id":"A1",
+        "username":"Anantraj14"
+    },
+    "marks":[30,40,50,60],
+    "score":[
+        {
+            "f1":25,
+            "f2":56
+        },
+        {
+            "f1":5,
+            "f2":18
+        }
+    ]
+}
